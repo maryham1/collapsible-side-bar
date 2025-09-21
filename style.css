@@ -1,0 +1,178 @@
+body{
+    padding: 0;
+    margin: 0;
+    background-color: aqua;
+}
+main{
+    padding: 20px;
+   
+}
+section{
+     display:flex;
+   
+   
+}
+.toggle_button{
+    display:block;
+    background:none;
+    width:30px;
+    height:20px;
+    cursor:pointer;
+    border:none;
+    border-radius: none;
+    padding:5px;
+   
+
+}
+.bar{
+    width:25px;
+    height:2px;
+    display: block;
+    margin: 3px auto;
+    background-color:white;
+    border-radius: 2px;
+}
+.text_flex{
+    display: flex;
+    gap:20px;
+}
+.logo{
+    color:white;
+    font-size: 20px;
+    margin-top:2px
+}
+
+.side_bar{
+    background-color: blue;
+    padding:20px;
+    top:0;
+    left:0;
+    height:100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width:50px;
+    transition: width 0.5s ease;
+}
+.expanded_sidebar{
+    width:150px;
+}
+.div_text{
+    margin-left:500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:500px;
+}
+h1{
+    text-align: center;
+    font-size: 40px;
+}
+ul{
+    display:flex;
+    flex-direction: column;
+    line-height: 1.7rem;
+    list-style-type: none;
+    padding: 0;
+}
+.expanded_lineHeight{
+    line-height: 4rem;
+}
+ul li a {
+    text-decoration: none;
+    color:white;
+    padding: 0;
+}
+i{
+    color:white;
+    padding:10px
+  
+}
+.hidden{
+    opacity: 0;
+}
+.non_hidden{
+    opacity: 1;
+}
+@media (max-width:767px){
+.div_text{
+    margin-left:100px;
+}
+.expanded_margin{
+    margin-left:150px;
+}
+h1{
+   
+    font-size: 20px;
+}
+.side_bar{
+    
+    width:50px;
+}
+.expanded_sidebar{
+    width:120px;
+}
+
+ul{
+    
+    line-height: 1rem;
+    
+}
+.expanded_lineHeight{
+    line-height: 3rem;
+}
+i{
+   
+    padding:7px
+  
+}
+ul li a{
+    font-size:15px
+}
+.text_flex{
+    gap:5px;
+    font-size:15px;
+}
+}
+
+@media (min-width:767px) and (max-width:1023px){
+    .div_text{
+    margin-left:100px;
+}
+.expanded_margin{
+    margin-left:150px;
+}
+h1{
+   
+    font-size: 50px;
+}
+.side_bar{
+    
+    width:50px;
+}
+.expanded_sidebar{
+    width:150px;
+}
+
+ul{
+    
+    line-height: 3rem;
+    
+}
+.expanded_lineHeight{
+    line-height: 5rem;
+}
+i{
+   
+    padding:10px
+  
+}
+ul li a{
+    font-size:10px
+}
+.text_flex{
+    gap:10px;
+    font-size:20px;
+}
+
+}
